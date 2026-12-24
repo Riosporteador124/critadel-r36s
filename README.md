@@ -4,6 +4,8 @@
 
 **[Descargar critadel-r36s.zip](https://github.com/Riosporteador124/critadel-r36s/releases/download/r36s-2026-12-23/critadel-r36s.zip)** · [Releases](https://github.com/Riosporteador124/critadel-r36s/releases) · [SHA-256](SHA256SUMS.txt)
 
+[Controles](#controles) · [Rendimiento](#rendimiento) · [Ayuda](#ayuda) · [Licencia MIT](LICENSE)
+
 **Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
 
 Adquiere [Critadel en Steam](https://store.steampowered.com/app/808010/Critadel/). Necesitas tu propia copia original. El ZIP del adaptador no incluye el juego.
@@ -19,22 +21,70 @@ Adquiere [Critadel en Steam](https://store.steampowered.com/app/808010/Critadel/
 3. Reserva 500 MiB adicionales. La preparación se realiza sin Internet.
 4. Abre Ports → Critadel PC y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para reintentar.
 
+### Comprobación de archivos
+
+Coloca estos tres archivos junto a los 47 archivos de audio directamente en gamedata.
+
+- `ports/critadel-pc/gamedata/data.win`
+- `ports/critadel-pc/gamedata/options.ini`
+- `ports/critadel-pc/gamedata/text_test_0.txt`
+
 ## Controles
 
-- Cruceta o stick izquierdo para moverte y stick derecho para apuntar.
-- X o R1 para disparar, A para saltar, B para esquivar e Y para interactuar.
-- L3 recarga, L1 usa el objeto especial y L2/R2 cambian de arma.
-- R3 fija el objetivo. Select + R3 muestra los FPS. Select abre el mapa y Start pausa.
-- Select + Start cancela la preparación o sale del juego.
+Esquema predeterminado del port. Puedes reasignar los botones en Opciones → Controles. L3 y R3 se pulsan presionando el stick correspondiente hacia dentro.
+
+| Control | Acción |
+| --- | --- |
+| Cruceta o stick izquierdo | Moverte y apuntar en ocho direcciones. |
+| Stick derecho | Apuntar en 360°. Tiene prioridad sobre la cruceta y el stick izquierdo. |
+| A / Abajo + A | Saltar o confirmar en menús. Abajo + A permite bajar de una plataforma. |
+| B | Esquivar o volver atrás en los menús. |
+| X o R1 | Disparar. Mantén para ráfagas o armas de carga. |
+| Y | Interactuar con cofres, puertas, personajes, tiendas y armas. Si no hay interacción cerca y falta munición en el cargador, recarga. |
+| L3 | Recargar manualmente incluso junto a objetos interactivos. |
+| L1 | Lanzar una granada o usar el objeto especial. |
+| L2 | Pulsa para el arma anterior o mantén para abrir la rueda de armas. |
+| R2 | Pulsa para el arma siguiente o mantén para cambiar al arma rápida. |
+| R3 | Fijar el objetivo. |
+| Select · toque corto | Abrir el mapa de la Torre. |
+| Start | Pausar y abrir la PDA. |
+| Select + R3 | Mostrar u ocultar los FPS. El contador empieza oculto. |
+| Select + Start | Cancelar la preparación o salir del juego. |
+
+### Cómo moverte y disparar a la vez
+
+1. Muévete con el stick izquierdo, apunta con el derecho y dispara con R1. Así puedes mantener ambos pulgares en los sticks.
+2. Si estás junto a un cofre y quieres recargar sin abrirlo, pulsa L3 en lugar de Y.
+3. Para ver los FPS sin fijar un objetivo, mantén Select antes de pulsar R3.
+
+## Rendimiento
+
+El indicador FPS XX.X/60 muestra los cuadros por segundo frente al límite de 60. Se inicia oculto en cada sesión. No hay un promedio de combate registrado.
 
 ## Cómo se adaptó
 
 El preparador verifica los datos de GameMaker con bytecode 17 y aplica la receta v5 sin conexión en Linux ARM64. El mando se detecta al iniciar y los botones se pueden reasignar en Opciones → Controles.
 
-## Rendimiento
+El port ajusta el encuadre a la pantalla y conserva las proporciones de la interfaz. Al importar una partida con los controles predeterminados de PC, adapta el esquema y conserva las asignaciones personalizadas.
 
-El contador muestra los cuadros reales frente al límite de 60 FPS. No se ha publicado un promedio de partida.
+## Ayuda
 
-## Si no arranca
+### ¿Cómo conservo mis partidas?
 
-Revisa la versión de PC, el espacio disponible y los nombres de archivo en `critadel-pc/VERSION REQUERIDA.txt`. Para reinstalar, vuelve a copiar los originales desde el PC.
+Antes de actualizar, copia ports/critadel-pc/userdata/ al PC. Conserva esa carpeta al instalar una versión nueva.
+
+### ¿Por qué desaparecieron los originales?
+
+Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.
+
+### ¿Qué reviso si falla la preparación?
+
+Si falla la validación, cuenta los 50 archivos. Compara los nombres de los 47 audiogroup*.dat con tools/inputs.json y comprueba que data.win pertenece a la versión 1.1.007b.
+
+### ¿Dónde encuentro el registro?
+
+Si regresa al menú, revisa ports/critadel-pc/log.txt antes de volver a abrirlo. Compara la versión con critadel-pc/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro.
+
+## Licencia
+
+La [licencia MIT](LICENSE) cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones.
