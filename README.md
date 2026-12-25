@@ -14,6 +14,22 @@ Adquiere [Critadel en Steam](https://store.steampowered.com/app/808010/Critadel/
 
 > **Antes de empezar** · Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva critadel-pc/userdata/ para proteger tus partidas.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Critadel PC.sh](src/Critadel%20PC.sh)
+
+El preparador en Python organiza la instalación. Los módulos en C gestionan la pantalla, el contador de FPS y la caché de shaders.
+
+- [native-graphics.sh](src/critadel-pc/compat/native-graphics.sh)
+- [portcompat.sh](src/critadel-pc/compat/portcompat.sh)
+- [port_clocks.py](src/critadel-pc/port_clocks.py)
+- [preparar.py](src/critadel-pc/preparar.py)
+- [critadel_display.c](src/critadel-pc/source/critadel_display.c)
+- [critadel_fps.c](src/critadel-pc/source/critadel_fps.c)
+- [portlibs.sh](src/critadel-pc/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/critadel-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Instalación
 
 1. Extrae critadel-r36s.zip en ports/ de la microSD. Deja Critadel PC.sh junto a critadel-pc/.
