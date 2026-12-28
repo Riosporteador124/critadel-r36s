@@ -1,20 +1,29 @@
-# Critadel · R36S
+<h1 align="center">Critadel</h1>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PC · FPS pendientes</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/critadel-r36s/releases/tag/r36s-2026-12-23"><img src="critadel.webp" width="760" alt="Critadel · Dani"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/critadel-r36s/releases/download/r36s-2026-12-23/critadel-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#ayuda">Ayuda</a> · <a href="https://github.com/Riosporteador124/critadel-r36s/releases/tag/r36s-2026-12-23">Ver release</a></p>
 
-![Critadel · Dani](critadel.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar critadel-r36s.zip](https://github.com/Riosporteador124/critadel-r36s/releases/download/r36s-2026-12-23/critadel-r36s.zip)** · [Releases](https://github.com/Riosporteador124/critadel-r36s/releases) · [SHA-256](SHA256SUMS.txt)
+[SHA-256](SHA256SUMS.txt)
 
-[Controles](#controles) · [Rendimiento](#rendimiento) · [Ayuda](#ayuda) · [Licencia MIT](LICENSE)
+[Rendimiento](#rendimiento) · [Licencia MIT](LICENSE)
 
 **Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
 
-Adquiere [Critadel en Steam](https://store.steampowered.com/app/808010/Critadel/). Necesitas tu propia copia original. El ZIP del adaptador no incluye el juego.
+Adquiere [Critadel en Steam](https://store.steampowered.com/app/808010/Critadel/). Necesitas tu propia copia original. El ZIP del port no incluye el juego.
 
 **Versión requerida** · Windows v1.1.007b · GameMaker Studio 2.3.7 VM
 
 > **Antes de empezar** · Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva critadel-pc/userdata/ para proteger tus partidas.
 
-## Código del adaptador
+## Código del port
 
 [Explorar el código en GitHub](src/) · [Critadel PC.sh](src/Critadel%20PC.sh)
 
