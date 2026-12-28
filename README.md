@@ -1,5 +1,5 @@
 <h1 align="center">Critadel</h1>
-<p align="center"><strong>Port por Dani · R36S</strong><br>PC · FPS pendientes</p>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PC</p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/critadel-r36s/releases/tag/r36s-2026-12-23"><img src="critadel.webp" width="760" alt="Critadel · Dani"></a>
 </p>
@@ -84,7 +84,7 @@ Esquema predeterminado del port. Puedes reasignar los botones en Opciones → Co
 
 ## Rendimiento
 
-El indicador FPS XX.X/60 muestra los cuadros por segundo frente al límite de 60. Se inicia oculto en cada sesión. No hay un promedio de combate registrado.
+El indicador FPS XX.X/60 muestra los cuadros por segundo frente al límite de 60. Se inicia oculto en cada sesión.
 
 ## Cómo se adaptó
 
